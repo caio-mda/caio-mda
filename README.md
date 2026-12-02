@@ -55,7 +55,7 @@ Electronic instrumentation, data acquisition, data analysis, circuit simulation,
 
 ## Projects
 
-### FM Modulation and Noise Simulation
+### [FM Modulation and Noise Simulation](https://github.com/gabriellefps/trabalho-comunicacoes1)
 
 Academic group project focused on frequency modulation, AWGN, SNR analysis, and the FM threshold effect using Python.
 
