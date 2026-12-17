@@ -36,7 +36,7 @@ Currently pursuing the Google Cybersecurity Professional Certificate and develop
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-![SQL (learning)](https://img.shields.io/badge/SQL-learning-blue?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-learning-blue?style=flat-square)
 
 **Tools and Systems**
 
